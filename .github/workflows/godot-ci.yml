@@ -34,4 +34,4 @@ jobs:
           token: ${{ secrets.GH_TOKEN }}
           generateReleaseNotes: true
           tag: v1.0.${{ github.run_number }}
-          artifacts: ${{ steps.export.outputs.archive_directory }}/*
+          artifacts: "/home/runner/.local/share/godot/builds/Windows Desktop/*"
